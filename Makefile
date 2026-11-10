@@ -8,7 +8,7 @@ target:
 	mkdir -p target
 
 scsslint:
-	scss-lint -c .scss-lint.yml 
+	scss-lint -c .scss-lint.yml
 
 target/CNAME: target
 	echo "www.xdsd.org" > target/CNAME
@@ -42,4 +42,3 @@ lint: scsslint
 
 clean:
 	rm -rf target
-

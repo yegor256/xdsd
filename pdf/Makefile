@@ -15,4 +15,3 @@ target/XDSD-WhitePaper.pdf: target $(DEPS)
 
 clean:
 	rm -rf target
-
